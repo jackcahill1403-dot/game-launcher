@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "featured": [
+  "exoplanet"
+ ],
+ "games": [
+  {
+   "id": "exoplanet",
+   "title": "EXOPLANET",
+   "tagline": "Dig the land, and the water follows.",
+   "description": "Early version 0.2\n\nYou are stranded on a world with a sun far too big for comfort. Your friend is bleeding beside the wreck, and you have two minutes to find a bandage. After that the valley is yours: fell trees and build with the logs, dig ditches and lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2: play with up to five friends over the internet. Choose Multiplayer, Host over the internet, and send them the four words. A main menu. A map that fills in as you explore, with marks you can name. Boats, a quad bike, an off-road car and a small plane to find and repair, and an excavator that needs work before it digs. Better sounds for tools and repairs.\n\nThis is a test version. The story scenes are left out for now, friends cannot see your vehicles yet, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
+   "status": "available",
+   "platform": "Windows PC",
+   "art": {
+    "hero": "art/exoplanet/hero.jpg",
+    "card": "art/exoplanet/card.jpg",
+    "logo": "art/exoplanet/logo.png"
+   },
+   "screenshots": [
+    "art/exoplanet/shot1.jpg",
+    "art/exoplanet/shot2.jpg",
+    "art/exoplanet/shot3.jpg",
+    "art/exoplanet/shot4.jpg",
+    "art/exoplanet/shot5.jpg",
+    "art/exoplanet/shot6.jpg"
+   ],
+   "facts": [
+    [
+     "Players",
+     "1 to 6"
+    ],
+    [
+     "Engine",
+     "Unreal Engine 5"
+    ],
+    [
+     "Saves",
+     "%LOCALAPPDATA%\\Exoplanet"
+    ]
+   ],
+   "version": "0.2.0",
+   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.2.0/exoplanet-0.2.0.zip",
+   "size": 2561451482,
+   "installedSize": 2743097501,
+   "sha256": "0cc3e8fb8e289fdecea1e455ee975465c4269026c47fefff78a5219663a99409",
+   "launch": {
+    "type": "exe",
+    "path": "Exoplanet.exe"
+   },
+   "pieces": [
+    1900000000,
+    661451482
+   ]
+  }
+ ]
+}
