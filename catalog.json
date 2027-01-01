@@ -8,13 +8,14 @@
    "id": "exoplanet",
    "title": "EXOPLANET",
    "tagline": "Dig the land, and the water follows.",
-   "description": "Early version 0.2.2\n\nYou are stranded on a world with a sun far too big for comfort. Your friend is bleeding beside the wreck, and you have two minutes to find a bandage. After that the valley is yours: fell trees and build with the logs, dig ditches and lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.2: research is a tree now, and metal matters. New in 0.2.2: a research tree from stone to steel, better engines and alien technology. Melt scrap and ore into bars at the forge. Swords, steel tools and new spears. Everything you build starts as a blue frame that you fill with parts. Drag anything into your hotbar. Gentler heat: you can always run. Holes by the lake stay dry until you dig through to the water. Your own bandage can save Anders. A smooth new sun. The download is one gigabyte smaller. Playing together needs 0.2.2 on both sides.\n\nThis is a test version. The story scenes are left out for now, friends cannot see your vehicles yet, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
+   "description": "Early version 0.2.2\n\nYou are stranded on a world with a sun far too big for comfort. Your friend is bleeding beside the wreck, and you have two minutes to find a bandage. After that the valley is yours: fell trees and build with the logs, dig ditches and lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.2: research is a tree now, and metal matters. A research tree from stone to steel, better engines and alien technology. Melt scrap and ore into bars at the forge. Swords, steel tools and new spears. Everything you build starts as a blue frame that you fill with parts. Drag anything into your hotbar. Gentler heat: you can always run. Holes by the lake stay dry until you dig through to the water. Your own bandage can save Anders. A smooth new sun. The download is one gigabyte smaller. Playing together needs 0.2.2 on both sides.\n\nThis is a test version. The story scenes are left out for now, friends cannot see your vehicles yet, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
    "status": "available",
    "platform": "Windows PC",
    "art": {
     "hero": "art/exoplanet/hero.jpg",
     "card": "art/exoplanet/card.jpg",
-    "logo": "art/exoplanet/logo.png"
+    "logo": "art/exoplanet/logo.png",
+    "depth": "art/exoplanet/depth.png"
    },
    "screenshots": [
     "art/exoplanet/shot1.jpg",
