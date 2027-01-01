@@ -8,7 +8,7 @@
    "id": "exoplanet",
    "title": "EXOPLANET",
    "tagline": "Dig the land, and the water follows.",
-   "description": "Early version 0.2.5\n\nYou are stranded on a world with a sun far too big for comfort. Your friend Anders wakes up beside the wreck and shows you the ropes. Then the valley is yours: fell trees and build with the logs, dig ditches and bunkers, lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.5: your hands. They close properly round every tool, the axe goes away while you pick something up, and butchering, carrying, splitting and placing logs are all new. Anders carries logs with both hands, no longer gets stuck, repeats himself less and can help you dig: he makes a shovel and digs a room with a ramp. Coal lies near the start and the forge also burns charcoal. Stones fly off the shovel again, trees no longer hang in the air, and taking things apart has its own sounds. Everybody needs the same version to play together.\n\nThis is a test version. The story scenes are left out for now, playing together is still being tested, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
+   "description": "Early version 0.2.6\n\nYou are stranded on a world with a sun far too big for comfort. Your friend Anders wakes up beside the wreck and shows you the ropes. Then the valley is yours: fell trees and build with the logs, dig ditches and bunkers, lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.6: nights are no longer pitch black, and the bedroll works when you are badly hurt: before, it woke you at once below 30 health. It can also sleep until morning. A tree gives about 8 logs instead of 3. Logs are shorter and every blueprint is redrawn for them; old buildings stay. Anders digs a straight hole instead of a ramp, and you can cover it: a leaf cover you drop through, or a log hatch with a lid and a ladder. Space climbs out of a hole. The first metal tools need scrap instead of bars, iron and copper rocks lie near the start, and the parts on the crafting stump light up so you see what to click. Small gaps in the ground are closed and songs loop without a pause.\n\nThis is a test version. The story scenes are left out for now, playing together is still being tested, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
    "status": "available",
    "platform": "Windows PC",
    "art": {
@@ -38,17 +38,17 @@
      "%LOCALAPPDATA%\\Exoplanet"
     ]
    ],
-   "version": "0.2.5",
-   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.2.5/exoplanet-0.2.5.zip",
-   "size": 1570720505,
-   "installedSize": 1865004142,
-   "sha256": "a4a23ca010abd80343f7f4fe1e01ff41dc5d01591f0cea1ed05eecda2ae4c923",
+   "version": "0.2.6",
+   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.2.6/exoplanet-0.2.6.zip",
+   "size": 1580069558,
+   "installedSize": 1874379890,
+   "sha256": "f809ff7568caec0de79412bd94d0f2b93fb181a7fdb1ecc0bedc9a199dd45df5",
    "launch": {
     "type": "exe",
     "path": "Exoplanet.exe"
    },
    "pieces": [
-    1570720505
+    1580069558
    ]
   }
  ]
