@@ -8,7 +8,7 @@
    "id": "exoplanet",
    "title": "EXOPLANET",
    "tagline": "Dig the land, and the water follows.",
-   "description": "Early version 0.2.1\n\nYou are stranded on a world with a sun far too big for comfort. Your friend is bleeding beside the wreck, and you have two minutes to find a bandage. After that the valley is yours: fell trees and build with the logs, dig ditches and lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.1: fixes from our first evening together. The ground is always there now, and if you ever end up below it you are put back. The medical bag lies closer and is marked on the screen. Sticks, stones, plant fibre and ore are easier to find, and everything you can pick up has a mark. Your tools are always shown at the lower edge. Hands and tools move when you walk and run. Axe cuts are smaller and land where you look. Texts in the crafting list are no longer cut off. Also new: chests, solar panels, batteries, lamps, water pumps, dams that leak before they break, and the first alien machines.\n\nThis is a test version. The story scenes are left out for now, friends cannot see your vehicles yet, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
+   "description": "Early version 0.2.2\n\nYou are stranded on a world with a sun far too big for comfort. Your friend is bleeding beside the wreck, and you have two minutes to find a bandage. After that the valley is yours: fell trees and build with the logs, dig ditches and lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.2: research is a tree now, and metal matters. New in 0.2.2: a research tree from stone to steel, better engines and alien technology. Melt scrap and ore into bars at the forge. Swords, steel tools and new spears. Everything you build starts as a blue frame that you fill with parts. Drag anything into your hotbar. Gentler heat: you can always run. Holes by the lake stay dry until you dig through to the water. Your own bandage can save Anders. A smooth new sun. The download is one gigabyte smaller. Playing together needs 0.2.2 on both sides.\n\nThis is a test version. The story scenes are left out for now, friends cannot see your vehicles yet, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
    "status": "available",
    "platform": "Windows PC",
    "art": {
@@ -38,18 +38,17 @@
      "%LOCALAPPDATA%\\Exoplanet"
     ]
    ],
-   "version": "0.2.1",
-   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.2.1/exoplanet-0.2.1.zip",
-   "size": 2599600248,
-   "installedSize": 2781372593,
-   "sha256": "99123d06fcd034ae6aaacb08ca1dd71ee03d6824bc1333ab5dd77b261b10e9d7",
+   "version": "0.2.2",
+   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.2.2/exoplanet-0.2.2.zip",
+   "size": 1585803658,
+   "installedSize": 1879952095,
+   "sha256": "b9f179c93cc13ecdcab6b2205e130e0d0764bddfcb204a631d967c317f3310c1",
    "launch": {
     "type": "exe",
     "path": "Exoplanet.exe"
    },
    "pieces": [
-    1900000000,
-    699600248
+    1585803658
    ]
   }
  ]
