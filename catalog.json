@@ -8,7 +8,7 @@
    "id": "exoplanet",
    "title": "EXOPLANET",
    "tagline": "Dig the land, and the water follows.",
-   "description": "Early version 0.2.9\n\nYou are stranded on a world with a sun far too big for comfort. Your friend Anders wakes up beside the wreck and shows you the ropes. Then the valley is yours: fell trees and build with the logs, dig ditches and bunkers, lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.9: the grey is gone: every page, the hotbar and the signs are clean dark glass now, item pictures are smooth, and what Anders says stands as plain text instead of in a box (its size can be changed). The mallet is swung with both hands, forward over the shoulder, and lands on the log you are building with. The hand that picks things up goes to where they lie, closes on them and puts them in the backpack. A new game now begins at one of seven places: the middle lake, the long lake in the west, the high tarn in the north, the eastern river, the south coast, the river pond, or the big island, where you need a boat to get away. Coal, iron and copper lie near all of them. You can change your keys in the settings. There is early controller support too: walking, looking, tools and the backpack. It has not been tried with a real controller yet, so tell us how it goes.\n\nThis is a test version. The story scenes are left out for now, playing together is still being tested, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
+   "description": "Early version 0.3.0\n\nYou are stranded on a world with a sun far too big for comfort. Your friend Anders wakes up beside the wreck and shows you the ropes. Then the valley is yours: fell trees and build with the logs, dig ditches and bunkers, lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.3.0: the planet fights back. There is a volcano with lava that can erupt, a deep rift, a crater and a field of stone towers, all on the map. Huge tsunamis can come from the sea and the lakes: the water pulls back first, then a wall of it hits the shore. In a bad storm, water can rush down from the mountains, and lakes and rivers rise over their banks. Both are rare and never come on the first day, but the spawn panel (F1, World) has buttons for them, up to DOOMSDAY TSUNAMI, and one to stop the water. The sea has waves and a current now. Before rain, dark clouds roll in and close the sky, and they open again after. Rocks, ore and coal go straight into your backpack when you mine them. Your old save works. Still early: waves and floods only run in single player so far.\n\nThis is a test version. The story scenes are left out for now, playing together is still being tested, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
    "status": "available",
    "platform": "Windows PC",
    "art": {
@@ -38,17 +38,17 @@
      "%LOCALAPPDATA%\\Exoplanet"
     ]
    ],
-   "version": "0.2.9",
-   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.2.9/exoplanet-0.2.9.zip",
-   "size": 1606737365,
-   "installedSize": 1901310979,
-   "sha256": "c303e92b2e1f6ae3f69d415b1a3c4dd994482cc6d0d78261909f5c09a29dc039",
+   "version": "0.3.0",
+   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.3.0/exoplanet-0.3.0.zip",
+   "size": 1607864903,
+   "installedSize": 1902917323,
+   "sha256": "45a498521925cfcb2fb521bbfd5b5d90bdf46e6edaeeb189d4fe1e2a335064f5",
    "launch": {
     "type": "exe",
     "path": "Exoplanet.exe"
    },
    "pieces": [
-    1606737365
+    1607864903
    ]
   }
  ]
