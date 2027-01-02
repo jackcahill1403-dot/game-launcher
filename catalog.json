@@ -8,7 +8,7 @@
    "id": "exoplanet",
    "title": "EXOPLANET",
    "tagline": "Dig the land, and the water follows.",
-   "description": "Early version 0.2.7\n\nYou are stranded on a world with a sun far too big for comfort. Your friend Anders wakes up beside the wreck and shows you the ropes. Then the valley is yours: fell trees and build with the logs, dig ditches and bunkers, lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.7: a spawn panel for trying things out: press F1 for every item, creatures, vehicles, weather, time, healing, flying and jumping to places. Things now stand properly on cabin floors and against walls, crafting works inside, and \"Dismantle\" only shows when there is nothing else to do. Water no longer races forward and back when the wind changes, and the foam is much calmer. Lakes fall when they drain into holes you dig and fill up again slowly. Anders digs a bigger hole, faster, and climbs out by himself. The mallet swings straight forward, and a tree gives about 5 logs.\n\nThis is a test version. The story scenes are left out for now, playing together is still being tested, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
+   "description": "Early version 0.2.8\n\nYou are stranded on a world with a sun far too big for comfort. Your friend Anders wakes up beside the wreck and shows you the ropes. Then the valley is yours: fell trees and build with the logs, dig ditches and bunkers, lead the lake where you want it, hunt, cook, mine, forge iron, and be careful who sees your fire.\n\nNew in 0.2.8: a completely new look for the backpack, crafting and building: sort, split, move and drop things, search recipes, make several at once and pin one to the screen. A compass, health bar and clock while you play. Alien groves with giant mushrooms and plants that glow at night, and living lamps you can pick and put on posts. Pickaxes break rocks into stone, and coal, copper, iron and violet ore lie around and in caves. Treehouses, tree platforms, cliff houses and ladders. A new death screen, blocking and parrying, and darker nights. Hunger, thirst and cold are much slower now. Water makes rings and plants bend when you walk through them.\n\nThis is a test version. The story scenes are left out for now, playing together is still being tested, and you will find bugs. Everybody needs the same version to play together. A saved game may not work in the next version.\n\nIt needs Windows 10 or 11 and a graphics card with DirectX 12. So far it has only been tested on an RTX 3070; on weaker cards choose Low or Medium in Settings, Graphics.",
    "status": "available",
    "platform": "Windows PC",
    "art": {
@@ -38,17 +38,17 @@
      "%LOCALAPPDATA%\\Exoplanet"
     ]
    ],
-   "version": "0.2.7",
-   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.2.7/exoplanet-0.2.7.zip",
-   "size": 1580176422,
-   "installedSize": 1874515455,
-   "sha256": "e25d54b1b650f3b7f33d4efe72a25e3cab2f32bb74ea683f7b4537ec2fd77bb9",
+   "version": "0.2.8",
+   "url": "https://github.com/jackcahill1403-dot/game-launcher/releases/download/exoplanet-0.2.8/exoplanet-0.2.8.zip",
+   "size": 1599662146,
+   "installedSize": 1894182860,
+   "sha256": "26e41010b8b5f57598b06322a20eb28692eda40232b55c9ff8ffc1e38d323165",
    "launch": {
     "type": "exe",
     "path": "Exoplanet.exe"
    },
    "pieces": [
-    1580176422
+    1599662146
    ]
   }
  ]
